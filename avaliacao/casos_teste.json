@@ -1,0 +1,249 @@
+[
+  {
+    "id": "caso_01_lavanderia_entrada",
+    "imagens": ["dados/exemplos/exemplo1.jpeg"],
+    "tipo_vistoria": "Entrada",
+    "nome_comodo_informado": "Area de servico",
+    "observacoes_usuario": "Verificar bancada, cuba, janela e conservação geral.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["servico", "cuba", "janela", "piso"]
+    },
+    "laudo_referencia": {
+      "tipo_comodo": "Area de servico",
+      "estado_geral": "Bom",
+      "resumo_executivo": "Área de serviço em ótimo estado aparente de conservação, com revestimentos íntegros, marcenaria alinhada, cuba com torneira instalada e boa iluminação.",
+      "checklist": [
+        {
+          "categoria": "Piso",
+          "item": "Piso porcelanato",
+          "status": "Bom",
+          "evidencia_visual": "Piso porcelanato cinza contínuo, sem trincas ou peças soltas visíveis.",
+          "observacao": "Sem ressalvas."
+        },
+        {
+          "categoria": "Paredes e Teto",
+          "item": "Revestimento e teto",
+          "status": "Bom",
+          "evidencia_visual": "Paredes com revestimento branco tipo tijolinho e teto claro sem manchas.",
+          "observacao": "Sem ressalvas."
+        },
+        {
+          "categoria": "Esquadrias",
+          "item": "Janela e armários",
+          "status": "Bom",
+          "evidencia_visual": "Janela de correr ao fundo e portas de armário alinhadas sem avarias visíveis.",
+          "observacao": "Conferir abertura e trincos presencialmente."
+        },
+        {
+          "categoria": "Eletrica e Iluminacao",
+          "item": "Luminária linear e tomada",
+          "status": "Bom",
+          "evidencia_visual": "Luminária embutida no teto e espelho de tomada na parede sobre a bancada.",
+          "observacao": "Testar pontos elétricos no local."
+        },
+        {
+          "categoria": "Hidraulica e Loucas",
+          "item": "Cuba inox e torneira",
+          "status": "Bom",
+          "evidencia_visual": "Cuba em inox e torneira metálica aparentam estar bem fixadas sobre a bancada.",
+          "observacao": "Testar vazão e escoamento no local."
+        },
+        {
+          "categoria": "Conservacao e Limpeza",
+          "item": "Limpeza e organização",
+          "status": "Bom",
+          "evidencia_visual": "Ambiente limpo e organizado, sem resíduos ou sinais de deterioração.",
+          "observacao": "Sem ressalvas."
+        }
+      ],
+      "pontos_atencao": [],
+      "itens_nao_observaveis": [
+        "Funcionamento real da torneira, ralo e tomadas",
+        "Interior dos armários fechados"
+      ],
+      "recomendacoes": [
+        "Realizar teste prático de escoamento da pia e funcionamento das tomadas na vistoria presencial."
+      ]
+    }
+  },
+  {
+    "id": "caso_02_lavanderia_sem_dica",
+    "imagens": ["dados/exemplos/exemplo1.jpeg"],
+    "tipo_vistoria": "Preventiva",
+    "nome_comodo_informado": "",
+    "observacoes_usuario": "",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["lavanderia", "bancada", "piso"]
+    }
+  },
+  {
+    "id": "caso_03_hall_entrada",
+    "imagens": ["dados/exemplos/exemplo2.jpeg"],
+    "tipo_vistoria": "Entrada",
+    "nome_comodo_informado": "Hall de entrada",
+    "observacoes_usuario": "Avaliar transição de piso, porta de entrada e iluminação em LED.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["hall", "piso", "porta", "iluminacao"]
+    }
+  },
+  {
+    "id": "caso_04_hall_sem_dica",
+    "imagens": ["dados/exemplos/exemplo2.jpeg"],
+    "tipo_vistoria": "Saida",
+    "nome_comodo_informado": "",
+    "observacoes_usuario": "Verificar marcas na parede ou desgaste no piso de entrada.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["piso", "parede", "porta"]
+    }
+  },
+  {
+    "id": "caso_05_quarto_entrada",
+    "imagens": ["dados/exemplos/exemplo3.jpeg"],
+    "tipo_vistoria": "Entrada",
+    "nome_comodo_informado": "Quarto",
+    "observacoes_usuario": "Avaliar piso amadeirado, janela e pintura/papel de parede.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["quarto", "piso", "janela", "parede"]
+    }
+  },
+  {
+    "id": "caso_06_quarto_preventiva",
+    "imagens": ["dados/exemplos/exemplo3.jpeg"],
+    "tipo_vistoria": "Preventiva",
+    "nome_comodo_informado": "",
+    "observacoes_usuario": "Foco em esquadrias, teto e possíveis pontos de umidade próxima à janela.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["quarto", "janela", "teto"]
+    }
+  },
+  {
+    "id": "caso_07_escritorio_entrada",
+    "imagens": ["dados/exemplos/exemplo4.jpeg"],
+    "tipo_vistoria": "Entrada",
+    "nome_comodo_informado": "Escritorio",
+    "observacoes_usuario": "Verificar estante embutida, piso de madeira e iluminação.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["escritorio", "estante", "piso", "janela"]
+    }
+  },
+  {
+    "id": "caso_08_escritorio_saida",
+    "imagens": ["dados/exemplos/exemplo4.jpeg"],
+    "tipo_vistoria": "Saida",
+    "nome_comodo_informado": "",
+    "observacoes_usuario": "Checar riscos no piso próximo à cadeira giratória e estado das paredes.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["piso", "parede", "janela"]
+    }
+  },
+  {
+    "id": "caso_09_sala_entrada",
+    "imagens": ["dados/exemplos/exemplo5.jpeg"],
+    "tipo_vistoria": "Entrada",
+    "nome_comodo_informado": "Sala de estar",
+    "observacoes_usuario": "Avaliar sanca com LED, piso e janelas.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["sala", "piso", "janela", "iluminacao"]
+    }
+  },
+  {
+    "id": "caso_10_area_social_multifoto",
+    "imagens": ["dados/exemplos/exemplo2.jpeg", "dados/exemplos/exemplo5.jpeg"],
+    "tipo_vistoria": "Entrada",
+    "nome_comodo_informado": "Area social integrada (Hall e Sala)",
+    "observacoes_usuario": "Análise conjunta com 2 ângulos da área social.",
+    "esperado": {
+      "estado_geral": "Bom",
+      "categorias_obrigatorias": [
+        "Piso",
+        "Paredes e Teto",
+        "Esquadrias",
+        "Eletrica e Iluminacao",
+        "Hidraulica e Loucas",
+        "Conservacao e Limpeza"
+      ],
+      "palavras_chave": ["sala", "piso", "iluminacao", "parede"]
+    }
+  }
+]
