@@ -106,13 +106,13 @@ python avaliacao/avaliar.py --live --prompt v2
 
 ## 🖼️ Prints de Tela
 
-> Adicione aqui capturas de tela da aplicação em funcionamento após configurar sua `GROQ_API_KEY` e rodar `streamlit run app/streamlit_app.py` (ex.: `docs/print_interface.png`, `docs/print_checklist.png`).
+### Tela inicial com upload de fotos e seleção de contexto
+![Tela inicial com upload de fotos e seleção de contexto](docs/print_interface.png)
 
-- _Tela inicial com upload de fotos e seleção de contexto:_ `(adicione seu print aqui)`
-- _Laudo gerado com checklist estruturado e botões de download:_ `(adicione seu print aqui)`
+### Laudo gerado com checklist estruturado (`exemplo5.jpeg` — Sala de estar)
+![Laudo gerado com checklist estruturado](docs/print_checklist.png)
+
+### Tratamento amigável de erro na interface (`404 model_not_found`)
+![Tratamento amigável de erro na interface](docs/print_erro_tratado.png)
 
 ---
-
-## 🌐 Link da Aplicação Publicada
-
-- _(Opcional — se publicar no Streamlit Community Cloud ou Hugging Face Spaces, insira o link aqui.)_
